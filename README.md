@@ -5,9 +5,9 @@ wanted to build a little mac app in rust with [rune](https://github.com/anomalyc
 - [write_open](https://github.com/rtzll/Write_Open) · my take on jason fried's write_on
 - [runeshot](https://github.com/rtzll/RuneShot) · a screenshot app that does exactly what i need
 - [rune-bvg](https://github.com/rtzll/rune-bvg) · the departure board at your u-bahn station, on your mac
-- [flap](https://github.com/rtzll/rune-flap) · a split-flap board that somehow turned into a [drum machine](https://flap.christianrotzoll.com/)
+- [rune-flap](https://github.com/rtzll/rune-flap) · a [split-flap board](https://flap.christianrotzoll.com/). one click from a to b, 65 to get back
 - [smudge](https://github.com/rtzll/rune-smudge) · a [sunscreen bottle simulator](https://smudge.christianrotzoll.com/)
-- [rune portal](https://github.com/rtzll/rune-portal) · a slightly more complicated way to [move a window](https://github.com/rtzll/rune-portal/blob/main/assets/demo.gif) on macos
+- [rune-portal](https://github.com/rtzll/rune-portal) · a slightly more complicated way to [move a window](https://github.com/rtzll/rune-portal/blob/main/assets/demo.gif) on macos
 
 also been playing around with [effect](https://github.com/Effect-TS/effect)
 
