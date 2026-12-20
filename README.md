@@ -7,6 +7,7 @@ wanted to build a little mac app in rust with [rune](https://github.com/anomalyc
 - [rune-bvg](https://github.com/rtzll/rune-bvg) · the departure board at your u-bahn station, on your mac
 - [flap](https://github.com/rtzll/rune-flap) · a split-flap board that somehow turned into a [drum machine](https://flap.christianrotzoll.com/)
 - [smudge](https://github.com/rtzll/rune-smudge) · a [sunscreen bottle simulator](https://smudge.christianrotzoll.com/)
+- [rune portal](https://github.com/rtzll/rune-portal) · a slightly more complicated way to [move a window](https://github.com/rtzll/rune-portal/blob/main/assets/demo.gif) on macos
 
 also been playing around with [effect](https://github.com/Effect-TS/effect)
 
