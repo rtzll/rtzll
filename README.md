@@ -17,3 +17,8 @@ also been playing around with [effect](https://github.com/Effect-TS/effect)
 - [effect-openapi-mcp](https://github.com/rtzll/effect-openapi-mcp) · turns an openapi spec into mcp tools
 - [site by site](https://github.com/rtzll/site-by-site) · [make your bookmarks fight each other](https://site-by-site.christianrotzoll.com/)
 - [tango video search](https://github.com/rtzll/tango-video-search) · [find that one performance](https://tvs.christianrotzoll.com/) you saw on youtube 3 years ago
+
+experiments in [blood](https://github.com/anomalyco/blood)
+
+- [sap](https://github.com/rtzll/sap) · [git worktrees](https://github.com/rtzll/sap/blob/main/docs/demo.gif) for people with more agents than disk space
+- [rose](https://github.com/rtzll/rose) · an ascii rose with a heartbeat. [pull a petal](https://rose.christianrotzoll.com/)
