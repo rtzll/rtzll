@@ -25,5 +25,6 @@ also been playing around with [effect](https://github.com/Effect-TS/effect)
 
 experiments in [blood](https://github.com/anomalyco/blood)
 
+- [blood-chime](https://github.com/rtzll/blood-chime) · a [musical instrument](https://bloodchime.christianrotzoll.com/) that insists on eye contact
 - [sap](https://github.com/rtzll/sap) · [git worktrees](https://github.com/rtzll/sap/blob/main/docs/demo.gif) for people with more agents than disk space
 - [rose](https://github.com/rtzll/rose) · an ascii rose with a heartbeat. [pull a petal](https://rose.christianrotzoll.com/)
