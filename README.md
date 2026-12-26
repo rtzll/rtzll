@@ -21,6 +21,7 @@ turns out you can pin as many repos as you want if you put them in a readme
 
 **a drop of [blood](https://github.com/anomalyco/blood)**
 
+- [bloodman](https://github.com/rtzll/bloodman) · [kick a bomb at a friend](https://bloodman.christianrotzoll.com/) and hope they don't kick it back
 - [blood-chime](https://github.com/rtzll/blood-chime) · a [musical instrument](https://bloodchime.christianrotzoll.com/) that insists on eye contact
 - [sap](https://github.com/rtzll/sap) · [git worktrees](https://github.com/rtzll/sap/blob/main/docs/demo.gif) for people with more agents than disk space
 - [rose](https://github.com/rtzll/rose) · an ascii rose with a heartbeat. [pull a petal](https://rose.christianrotzoll.com/)
