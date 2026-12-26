@@ -2,6 +2,7 @@ turns out you can pin as many repos as you want if you put them in a readme
 
 gave [three.js](https://github.com/mrdoob/three.js) a spin
 
+- [password-claw](https://github.com/rtzll/password-claw) · [win your password](https://password-claw.christianrotzoll.com/) one letter at a time. the claw is not on your side
 - [kern](https://github.com/rtzll/kern) · [take a keyboard apart](https://kern.christianrotzoll.com/) mid-sentence and finish typing on the circuit board
 - [berlin-trams](https://github.com/rtzll/berlin-trams) · [rotate the M4](https://tram.christianrotzoll.com/urbanliner?line=M4) while waiting for the M4
 
