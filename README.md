@@ -15,6 +15,7 @@ turns out you can pin as many repos as you want if you put them in a readme
 
 **a pinch of [effect](https://github.com/Effect-TS/effect)**
 
+- [glance](https://github.com/rtzll/glance) · [find a free weekend](https://glance.christianrotzoll.com/) before you fill it
 - [token split](https://github.com/rtzll/token-split) · [count the tokens](https://token-split.christianrotzoll.com/) you spent asking for one tiny change
 - [booked](https://github.com/rtzll/booked) · [look busy](https://booked.christianrotzoll.com/) without making any plans
 - [bubbles](https://github.com/rtzll/bubbles) · the trick to getting a reply is to [write it yourself](https://bubbles.christianrotzoll.com/)
