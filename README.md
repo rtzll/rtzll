@@ -17,9 +17,7 @@ turns out you can pin as many repos as you want if you put them in a readme
 
 - [glance](https://github.com/rtzll/glance) · [plan your entire year on one page](https://glance.christianrotzoll.com/). try to leave a weekend free
 - [token split](https://github.com/rtzll/token-split) · your [year in tokens](https://token-split.christianrotzoll.com/). the busiest month hits the highest note
-- [booked](https://github.com/rtzll/booked) · a [fake calendar](https://booked.christianrotzoll.com/) for when “i'm busy” needs a screenshot
 - [bubbles](https://github.com/rtzll/bubbles) · [write both sides of an argument](https://bubbles.christianrotzoll.com/). save your victory as a gif
-- [site by site](https://github.com/rtzll/site-by-site) · [rank your bookmarks](https://site-by-site.christianrotzoll.com/) one duel at a time
 - [tango video search](https://github.com/rtzll/tango-video-search) · [find that one performance](https://tvs.christianrotzoll.com/) you saw on youtube 3 years ago
 
 **a drop of [blood](https://github.com/anomalyco/blood)**
