@@ -11,7 +11,7 @@ turns out you can pin as many repos as you want if you put them in a readme
 
 - [huey](https://github.com/rtzll/huey) · a [color picker](https://huey.christianrotzoll.com/) you can pet
 - [rune-flap](https://github.com/rtzll/rune-flap) · i built a [split-flap departure board](https://flap.christianrotzoll.com/). somehow it became a drum machine
-- [runeshot](https://github.com/rtzll/RuneShot) · take three screenshots in a row and [drag the second one](https://github.com/rtzll/RuneShot/blob/main/assets/demo/hero.gif) into your notes
+- [runeshot](https://github.com/rtzll/RuneShot) · a [screenshot app](https://github.com/rtzll/RuneShot/blob/main/docs/demos.md) for everything between “let me show you” and hitting send
 
 **a pinch of [effect](https://github.com/Effect-TS/effect)**
 
